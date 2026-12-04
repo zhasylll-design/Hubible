@@ -2,13 +2,14 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'JetBrains Mono', sans-serif;
 
     --background_color: #2A2529;
     --main_color: #F3F0E7;
 }
 
 body {
-    padding: 2% 4%;
+    padding: 40px 80px;
     width:100vw;
     height:100vh;
     background-color: var(--background_color);
@@ -19,18 +20,21 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    margin-bottom: 100px;
     #head_container {
         display: flex;
         gap:50px;
         align-items: center;
         #explore_btn {
             background-color: var(--main_color);
-            border-radius: 25px;
+            border-radius: 10px;
             height: 35px;
             font-size: 20px;
+            font-weight: 700;
             padding: 0 20px 0 20px;
             border: 0;
             color:var(--background_color);
+            cursor:pointer;
         }
         a{
             text-decoration: none;
@@ -39,8 +43,8 @@ body {
         }
     }
     #Hubible_logo {
-        height: clamp(25px, 15vh, 50px);
-        width: auto;
+        height: auto;
+        width: clamp(100px, 15vw, 400px);
     }
 }
 
@@ -48,7 +52,7 @@ body {
     position: fixed;
     inset: -1000px;
     z-index: -1;
-    background-image: url(./images/background_image.svg);
+    background-image: url(../assets/images/background_image.svg);
     background-size: 40px 40px;
     opacity: 0.08;
     pointer-events: none;
@@ -62,5 +66,27 @@ body {
     }
     to {
         background-position: 40px 0px;
+    }
+}
+
+.main{
+    display:flex;
+    flex-direction: column;
+    gap:600px;
+    color:var(--main_color);
+    #main_image{
+        position: absolute;
+        right: 150px;
+        height: clamp(50px, 60vh, 700px);
+        width: auto;
+        filter: drop-shadow(0 0 20px var(--main_color));
+    }
+    #explore_btn2{
+        border:0;
+        height:100px;
+        width:clamp(100px, 15vw, 250px);
+        border-radius: 20px;
+        font-size:40px;
+        cursor:pointer;
     }
 }
