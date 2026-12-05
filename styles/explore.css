@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    --background_color: #2A2529;
+    --main_color: #F3F0E7;
+}
+
+body {
+    padding: 40px 80px;
+    width:100vw;
+    height:100vh;
+    background-color: var(--background_color);
+    box-sizing: border-box;
+    display:grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 15vh 75vh;
+}
+
+#header{
+    #Hubible_logo {
+        height: auto;
+        width: clamp(100px, 13vw, 400px);
+    }
+}
+
+.pattern-background {
+    position: fixed;
+    inset: -1000px;
+    z-index: -1;
+    background-image: url(../assets/images/background_image.svg);
+    background-size: 40px 40px;
+    opacity: 0.08;
+    pointer-events: none;
+    transform: rotate(45deg);
+    animation: pattern-move 5s linear infinite;
+}
+
+@keyframes pattern-move {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 40px 0px;
+    }
+}
+
+#pick{
+    color:white;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    #btns{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+        gap:10px;
+    }
+}

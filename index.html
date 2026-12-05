@@ -5,9 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hubible</title>
     <link href="./styles/style.css" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="./styles/font.css" rel="stylesheet">
 </head>
 <body>
     <div class="pattern-background"></div>
@@ -20,11 +18,14 @@
     </div>
     <div class="main">
         <image src="./assets/images/main_image.svg" alt="main image cards floating" id="main_image"></image>
-        <div>
+        <div id="main_content">
             <h1>Welcome to Hubible!</h1>
-            <p>This is a good project</p>
+            <p>Hubible is a personal digital space where learning,
+                entertainment, useful tools, and creativity come together. 
+                Explore new things, discover useful resources, take a break,
+                or simply enjoy what this little corner of the internet has to offer.</p>
         </div>
-        <button id="explore_btn2">Explore</button>
+        <input id="explore_btn2" value="Explore" type="button" onclick="location.href='./pages/explore.html'">
     </div>
 </body>
 </html>
