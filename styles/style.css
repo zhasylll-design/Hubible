@@ -24,7 +24,8 @@ body {
     justify-content: space-between;
     #head_container {
         display: flex;
-        gap:50px;
+        gap:25px;
+        height:100%;
         align-items: center;
         #explore_btn {
             background-color: var(--main_color);
@@ -36,6 +37,10 @@ body {
             border: 0;
             color:var(--background_color);
             cursor:pointer;
+        }
+        #account_logo{
+            height:50px;
+            width:auto;
         }
         a{
             text-decoration: none;
@@ -85,7 +90,7 @@ body {
     #main_image{
         position: absolute;
         right: 150px;
-        height: clamp(50px, 60vh, 700px);
+        height: clamp(50px, 50vh, 600px);
         width: auto;
         filter: drop-shadow(0 0 20px var(--main_color));
     }
@@ -96,5 +101,11 @@ body {
         border-radius: 20px;
         font-size:40px;
         cursor:pointer;
+    }
+    #footer{
+        text-align: center;
+        a{
+            color:var(--main_color);
+        }
     }
 }
