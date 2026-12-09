@@ -50,10 +50,12 @@
         font-size:40px;
         cursor:pointer;
     }
-    #footer{
-        text-align: center;
-        a{
-            color:var(--main_color);
-        }
+}
+
+#footer{
+    color: var(--main_color);
+    text-align: center;
+    a{
+        color:var(--main_color);
     }
 }
