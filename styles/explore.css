@@ -33,26 +33,7 @@ body {
     }
 }
 
-.pattern-background {
-    position: fixed;
-    inset: -1000px;
-    z-index: -1;
-    background-image: url(../assets/images/background_image.svg);
-    background-size: 40px 40px;
-    opacity: 0.08;
-    pointer-events: none;
-    transform: rotate(45deg);
-    animation: pattern-move 5s linear infinite;
-}
 
-@keyframes pattern-move {
-    from {
-        background-position: 0 0;
-    }
-    to {
-        background-position: 40px 0px;
-    }
-}
 
 #pick{
     color:var(--main_color);
